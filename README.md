@@ -65,3 +65,17 @@ Each notebook includes data preprocessing, model training, evaluation, and visua
 
 - Incorporating time lags for causal features into training to improve model performance.
 - Exploring advanced architectures like Transformer models to enhance causal feature integration.
+
+
+## Citation
+
+If you use this work, please cite as:
+
+```bibtex
+@article{hossain2025learning,
+  title={Learning what matters: Causal time series modeling for arctic sea ice prediction},
+  author={Hossain, Emam and Gani, Md Osman},
+  booktitle={AI for Timeseries (AI4TS) Workshop at International Joint Conference on Artificial Intelligence (IJCAI)},
+  year={2025}
+}
+```
