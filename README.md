@@ -72,7 +72,7 @@ Each notebook includes data preprocessing, model training, evaluation, and visua
 If you use this work, please cite as:
 
 ```bibtex
-@article{hossain2025learning,
+@INPROCEEDINGS{hossain2025learning,
   title={Learning what matters: Causal time series modeling for arctic sea ice prediction},
   author={Hossain, Emam and Gani, Md Osman},
   booktitle={AI for Timeseries (AI4TS) Workshop at International Joint Conference on Artificial Intelligence (IJCAI)},
